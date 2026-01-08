@@ -2,7 +2,7 @@
 
 - 💻 Typescript, React, Python  
 - 📫 How to reach me: 
-  - Email: 12greg21@gmail.com
+  - Email: forsteg@mcmaster.ca
   - Linkedin: https://www.linkedin.com/in/greg-forster/
 
 
